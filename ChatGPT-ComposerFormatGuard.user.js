@@ -2,7 +2,7 @@
 // @name			ChatGPT-ComposerFormatGuard
 // @name:zh-CN		ChatGPT-输入格式保护
 // @namespace		https://github.com/Mehver
-// @version		    1.1
+// @version		    1.2
 // @description		Keep pasted and typed Markdown literal in the ChatGPT composer until it is sent.
 // @description:zh-CN	让粘贴和键入的 Markdown 在 ChatGPT 输入框中保持原样，发送后再由 ChatGPT 渲染。
 // @author		    https://github.com/Mehver
