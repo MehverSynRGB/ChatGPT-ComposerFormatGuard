@@ -40,4 +40,8 @@ ChatGPT 输入框从纯文本/Markdown 式编辑转向实时富文本格式化�
 
 ## 许可证
 
-[BSD 3-Clause License](LICENSE)
+本项目同时采用 **`BSD 3-Clause License`** 与 **`MIT + NO CLAUDE License (MITNC-1.0)`** 发布，两种协议并列适用，需同时遵守。
+
+Copyright (c) 2026 Mehver (https://github.com/Mehver). All rights reserved.
+
+完整协议文本见 [LICENSE](LICENSE) 与 [LICENSE-MITNC](LICENSE-MITNC)。

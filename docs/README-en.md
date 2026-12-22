@@ -40,4 +40,8 @@ The switch from a plain-text/Markdown-style composer to live rich-text formattin
 
 ## License
 
-[BSD 3-Clause License](../LICENSE)
+This project is released under both **`BSD 3-Clause License`** and **`MIT + NO CLAUDE License (MITNC-1.0)`**, which apply concurrently.
+
+Copyright (c) 2026 Mehver (https://github.com/Mehver). All rights reserved.
+
+See [LICENSE](../LICENSE) and [LICENSE-MITNC](../LICENSE-MITNC) for the full license texts.
